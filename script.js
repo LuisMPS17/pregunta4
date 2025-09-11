@@ -38,8 +38,8 @@ var estadoInicio = {
 var estadoPrincipal = {
     preload: function () {
         juego.load.image('fondo', 'img/bg2.png');
-        juego.load.spritesheet('animacion', 'img/1.png', 256, 256); // Asegúrate que el archivo y tamaño son correctos
-        juego.load.spritesheet('enemigo', 'img/nave.png');
+        juego.load.spritesheet('animacion', 'img/1.png', 256, 256);
+        juego.load.spritesheet('enemigo', 'img/Nave.png');
         juego.load.image('laser', 'img/laser.png');
         juego.load.audio('sonidoDisparo', 'sounds/laser.mp3');
         juego.load.audio('sonidoExplosion', 'sounds/explosion.mp3');
@@ -159,4 +159,5 @@ var estadoPrincipal = {
 
 juego.state.add('inicio', estadoInicio);
 juego.state.add('principal', estadoPrincipal);
+
 juego.state.start('inicio');
